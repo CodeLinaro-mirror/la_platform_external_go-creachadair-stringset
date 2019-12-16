@@ -1,0 +1,8 @@
+// Needed by Go extractor.
+bootstrap_go_package {
+    name: "creachadair-stringset",
+    pkgPath: "bitbucket.org/creachadair/stringset",
+    srcs: [
+        "stringset.go",
+    ],
+}
