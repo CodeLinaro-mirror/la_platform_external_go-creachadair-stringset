@@ -1,0 +1,18 @@
+name: "go-creachadair-stringset"
+description:
+    "The stringset package implements a lightweight set-of-strings type "
+    "based around Go's built-in map type."
+
+third_party {
+  url {
+    type: HOMEPAGE
+    value: "https://bitbucket.org/creachadair/stringset/"
+  }
+  url {
+    type: GIT
+    value: "https://bitbucket.org/creachadair/stringset/"
+  }
+  version: "v0.0.3"
+  last_upgrade_date { year: 2019 month: 11 day: 22 }
+  license_type: NOTICE
+}
