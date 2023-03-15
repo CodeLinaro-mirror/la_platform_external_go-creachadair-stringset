@@ -1,3 +1,7 @@
+# This project was upgraded with external_updater.
+# Usage: tools/external_updater/updater.sh update go-creachadair-stringset
+# For more info, check https://cs.android.com/android/platform/superproject/+/master:tools/external_updater/README.md
+
 name: "go-creachadair-stringset"
 description: "The stringset package implements a lightweight set-of-strings type based around Go\'s built-in map type."
 third_party {
@@ -9,11 +13,11 @@ third_party {
     type: GIT
     value: "https://bitbucket.org/creachadair/stringset/"
   }
-  version: "v0.0.10"
+  version: "v0.0.11"
   license_type: NOTICE
   last_upgrade_date {
-    year: 2022
+    year: 2023
     month: 3
-    day: 29
+    day: 15
   }
 }
