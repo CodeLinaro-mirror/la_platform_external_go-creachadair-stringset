@@ -30,11 +30,16 @@ func (s Set) String() string {
 	if s.Empty() {
 		return "ø"
 	}
-	elts := make([]string, len(s))
-	for i, elt := range s.Elements() {
-		elts[i] = strconv.Quote(elt)
+	elts := s.Elements()
+	var out strings.Builder
+	out.WriteString("{")
+	out.WriteString(strconv.Quote(elts[0]))
+	for _, elt := range elts[1:] {
+		out.WriteString(", ")
+		out.WriteString(strconv.Quote(elt))
 	}
-	return "{" + strings.Join(elts, ", ") + "}"
+	out.WriteString("}")
+	return out.String()
 }
 
 // bigSmall returns the bigger set as the first return value and the smaller as the second.
