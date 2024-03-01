@@ -1,6 +1,6 @@
 module bitbucket.org/creachadair/stringset
 
-go 1.20
+go 1.21
 
 require honnef.co/go/tools v0.4.7
 
